@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="ru" data-base="">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Проект — Схема метро</title>
+<meta name="description" content="Схема метро — история метрополитенов и скоростного внеуличного транспорта в схемах: города, хронология, впечатления, статистика и архив.">
+<meta name="theme-color" content="#367FB4">
+<link rel="icon" href="favicon.ico">
+<link rel="stylesheet" href="assets/style.css">
+<meta property="og:title" content="Проект — Схема метро">
+</head>
+<body class="">
+<a class="skip-link" href="#main">К содержанию</a>
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="index.html" aria-label="Схема метро — на главную">
+      <img class="brand-tile" src="assets/img/ui/brand_tile.webp" alt="" width="144" height="72">
+      <span class="brand-text"><span class="brand-name">Схема метро</span><span class="brand-sub">История метрополитенов в схемах</span></span>
+    </a>
+    <nav class="top-nav" aria-label="Основная навигация"><a href="index.html">Главная</a><a href="author.html">Автор</a><a class="is-active" href="about.html" aria-current="page">Проект</a><a href="koncepcia.html">Концепция</a><a href="news.html">Новости</a><a href="statistika.html">Статистика</a><a href="photo.html">Впечатления</a><a href="raznoe.html">Разное</a><a href="arhiv.html">Архив</a><a href="links.html">Ссылки</a></nav>
+    <div class="header-actions">
+      <button type="button" class="icon-btn" id="search-open" aria-label="Поиск по сайту" title="Поиск (/)">
+        <svg viewBox="0 0 24 24" width="21" height="21" aria-hidden="true"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2"/><path d="M16.5 16.5 21 21" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+      </button>
+      <button type="button" class="icon-btn menu-toggle" id="menu-toggle" aria-label="Открыть меню" aria-expanded="false" aria-controls="mobile-drawer">
+        <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+      </button>
+    </div>
+  </div>
+  <nav id="mobile-drawer" class="mobile-drawer" aria-label="Мобильное меню" hidden><a href="index.html">Главная</a><a href="author.html">Автор</a><a class="is-active" href="about.html" aria-current="page">Проект</a><a href="koncepcia.html">Концепция</a><a href="news.html">Новости</a><a href="statistika.html">Статистика</a><a href="photo.html">Впечатления</a><a href="raznoe.html">Разное</a><a href="arhiv.html">Архив</a><a href="links.html">Ссылки</a><a href="sitemap.html">Карта сайта</a><a href="gb.html">Гостевая книга</a></nav>
+</header>
+
+<div class="search-overlay" id="search-overlay" hidden role="dialog" aria-modal="true" aria-label="Поиск по сайту">
+  <div class="search-panel card">
+    <div class="search-bar">
+      <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2"/><path d="M16.5 16.5 21 21" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+      <input id="search-input" type="search" placeholder="Город, год, схема, страница…" autocomplete="off" spellcheck="false" aria-label="Поиск">
+      <button type="button" class="icon-btn" id="search-close" aria-label="Закрыть поиск">✕</button>
+    </div>
+    <div class="search-hints" id="search-hints">Например: Москва 1953, Киев, Нью-Йорк, статистика</div>
+    <div class="search-results" id="search-results" role="listbox" aria-label="Результаты поиска"></div>
+  </div>
+</div>
+
+<main id="main" class="site-main ">
+  <div class="page-layout no-sidebar">
+    <div class="content-col"><nav class="breadcrumbs" aria-label="Навигация по разделу"><ol><li><a href="index.html">Главная</a></li><li aria-current="page"><span>Проект</span></li></ol></nav><header class="page-header"><p class="eyebrow">О сайте</p><h1>Проект</h1></header><div class="card prose-content"><p><span style="color:#FFFFFF"> Проект <span class="accent-text"><strong>Схема метро - История метрополитенов в схемах</strong></span> посвящён самым прекрасным инженерным сооружениям современности – метрополитенам, а так же другим видам скоростного внеуличного рельсового транспорта, таким как лёгкий метрополитен, скоростной трамвай и монорельс. Основные критерии отбора транспортных систем у меня такие же, как и у Роберта Швандля: это городские массовые скоростные электрические рельсовые транспортные системы, используемые прежде всего для перемещения в пределах города, длиной более одного километра, полностью независимые от других транспортных систем и уличного движения (то есть не имеющие с ними пересечений в одном уровне) и имеющие короткие интервалы движения между поездами. Данные системы не должны быть обязательно подземными, могут встречаться как наземные варианты, так и надземные. Фуникулёры, подземные фуникулёры, канатные дороги, подобные им виды транспорта и пригородные транспортные системы на схемах не указаны. Статистики по ним нет.</p><p>Я постарался собрать и отобразить наиболее полную информацию как о самих системах скоростного внеуличного рельсового транспорта, так и об изменениях, происходящих с ними, таких как открытие или переименование новых линий, станций, перегонов или пересадочных узлов. Все исходные данные были почерпнуты из различных источников информации, как в Интернете, так и в средствах массовой информации. Если изменения, происходившие в прошлом, установить несложно, то ближайшие перспективы развития указаны достаточно условно, причём как по датам открытия, так и по самим открываемым линиям и станциям.</p><p>На сегодняшний день <span class="accent-text"><strong>Схема метро - История метрополитенов в схемах</strong></span> – это сайт, на котором можно найти полную историю действующих, строящихся и проектируемых метрополитенов и других видов скоростного внеуличного рельсового транспорта городов России, всех стран СНГ, всех стран Африки и, частично, других стран; это сайт, на котором собрана уникальная статистика; это сайт, который содержит одну из самых больших коллекций ссылок в своей тематике в Рунете. Количество схем и информации постоянно растёт.</p><p>На странице <a href="index.html">Главная</a> в разделах <a href="sng.html">СНГ</a> и <a href="inostr.html">ОСТАЛЬНЫЕ</a> можно найти списки городов, схемы которых представлены в данном проекте.</p><p>Узнать немного обо мне, авторе данного проекта, можно перейдя на страницу <a href="author.html">Автор</a>.</p><p>Ответы на все вопросы, почему выбраны те или иные города, почему схемы выглядят так, а не иначе, как осуществлялся перевод названий станций, и многие другие можно получить, перейдя на страницу <a href="koncepcia.html">Концепция</a>.</p><p>Узнать, какие изменения произошли на проекте за последнее время, можно перейдя на страницу <a href="news.html">Новости</a>.</p><p>Ответы на вопросы: сколько метрополитенов в той или иной стране, сколько в них линий и станций, когда они были построены, какой подвижной состав в них используется и многие другие можно получить, перейдя на страницу <a href="statistika.html">Статистика</a>.</p><p>На странице <a href="photo.html">Впечатления</a> в разделах <a href="photo1.html">СНГ</a>, <a href="photo2.html">ЕВРОПА</a> и <a href="photo3.html">ОСТАЛЬНЫЕ</a> можно ознакомиться с моими впечатлениями о посещении систем скоростного внеуличного транспорта городов, в которых я побывал.</p><p>Все схемы, которые по тем или иным причинам не вошли в основные разделы сайта, а так же схемы, присланные мне пользователями, можно найти, перейдя на страницу <a href="raznoe.html">Разное</a>.</p><p>Информацию, некогда размещённую на проекте и впоследствии удалённую из основных разделов, а также разделы, по тем или иным причинам утратившие актуальность, можно найти, перейдя на страницу <a href="arhiv.html">Архив</a>.</p><p>Поскольку аспекты жизнедеятельности метрополитенов и других видов скоростного внеуличного транспорта в разных городах и странах разные, на этом проекте нет детального описания особенностей их функционирования. Здесь есть только общая информация, но нет описания линий, станций, подвижного состава, часов работы, интервалов движения и многого другого – всё описать невозможно. Если же данная информация про какой-либо город интересует, её можно найти, пройдя на соответствующие ресурсы через постоянно обновляемую страницу <a href="links.html">Ссылки</a>.</p><p>Если проект Вам понравился, и Вы хотите помочь его развитию, не забывайте про контекстную рекламу на страницах сайта.</p><p>Проект <span class="accent-text"><strong>Схема метро - История метрополитенов в схемах</strong></span> является абсолютно некоммерческим, все материалы выложены в открытом доступе. В случае использования этих материалов, ссылка на данный сайт обязательна!</span></p><p><span style="color:#FFFFFF"> Идея создания сайта появилась у меня довольно давно, но не было чёткого понимания, как он должен выглядеть. В 2007 году я сделал первую версию своего проекта <span class="accent-text"><strong>Схема метро - История метрополитенов в схемах</strong></span>, сразу же разместив все имеющиеся у меня схемы. Главным критерием для меня стала достоверность размещаемой информации, работа над этим ведётся постоянно. Другие изменения либо входят в моё видение проекта, либо подсказываются мне пользователями. С радостью рассмотрю все идеи! Вместе можно сделать данный проект лучше! </span></p><p><span style="color:#FFFFFF"> Спасибо за помощь в создании проекта: </span><span class="accent-text"><strong>Buchlotnik</strong></span><span style="color:#FFFFFF">, <span class="accent-text"><strong>Enigma</strong></span><span style="color:#FFFFFF">, <span class="accent-text"><strong>Nomernoy</strong></span><span style="color:#FFFFFF">, <span class="accent-text"><strong>Иван</strong></span><span style="color:#FFFFFF">, <span class="accent-text"><strong>Рон Уизли</strong></span><span style="color:#FFFFFF">, <span class="accent-text"><strong>Спилберг</strong></span><span style="color:#FFFFFF">, <span class="accent-text"><strong>Фуфсяк</strong></span><span style="color:#FFFFFF">, <span class="accent-text"><strong>Юрик</strong></span><span style="color:#FFFFFF">, <strong>Malex Ussr</strong>, <strong>Nik Smirnov</strong>, <strong>Татьяне Борисовой</strong>, <strong>Игорю Ледовскому</strong>, <strong>Льву Мощевитину</strong>, <strong>Сергею Филатову</strong>, <strong>Вадиму Фролову</strong>.</span></span></span></span></span></span></span></span></p><p><span style="color:#FFFFFF">С уважением,<br>Алексей Борисов.</span></p></div></div>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <img class="footer-line" src="assets/img/full/line4.webp" alt="Создание, развитие проекта: Алексей Борисов" width="1003" height="47" loading="lazy">
+    <nav class="footer-nav" aria-label="Навигация в подвале"><a href="index.html">Главная</a><a href="author.html">Автор</a><a href="about.html">Проект</a><a href="koncepcia.html">Концепция</a><a href="news.html">Новости</a><a href="statistika.html">Статистика</a><a href="photo.html">Впечатления</a><a href="raznoe.html">Разное</a><a href="arhiv.html">Архив</a><a href="links.html">Ссылки</a><a href="sitemap.html">Карта сайта</a><a href="gb.html">Гостевая книга</a></nav>
+    <p class="footer-note">Создание, развитие проекта: Алексей Борисов © 2007–2024. При использовании материалов сайта ссылка обязательна.</p>
+    <p class="footer-archive">Материалы сохранены из архива <a href="https://metroschemes.narod.ru/" target="_blank" rel="noopener noreferrer">metroschemes.narod.ru</a>. Недоступные в архиве страницы заменены заглушками.</p>
+  </div>
+</footer>
+
+<div class="lightbox" id="lightbox" hidden role="dialog" aria-modal="true" aria-label="Просмотр изображения">
+  <div class="lb-backdrop" data-lb-close></div>
+  <div class="lb-toolbar">
+    <span class="lb-counter" id="lb-counter"></span>
+    <span class="lb-spacer"></span>
+    <button type="button" class="lb-btn" id="lb-prev" aria-label="Предыдущее изображение" title="Предыдущее (←)">‹</button>
+    <button type="button" class="lb-btn" id="lb-next" aria-label="Следующее изображение" title="Следующее (→)">›</button>
+    <button type="button" class="lb-btn" id="lb-zoom-out" aria-label="Уменьшить" title="Уменьшить (-)">−</button>
+    <button type="button" class="lb-btn" id="lb-zoom-reset" aria-label="Сбросить масштаб" title="Сбросить масштаб (0)">100%</button>
+    <button type="button" class="lb-btn" id="lb-zoom-in" aria-label="Увеличить" title="Увеличить (+)">+</button>
+    <button type="button" class="lb-btn lb-close" id="lb-close" aria-label="Закрыть просмотр" title="Закрыть (Esc)">✕</button>
+  </div>
+  <div class="lb-stage" id="lb-stage"><img id="lb-img" alt=""></div>
+  <div class="lb-caption" id="lb-caption"></div>
+</div>
+
+<script src="assets/search.js" defer></script>
+<script src="assets/app.js" defer></script>
+</body>
+</html>
