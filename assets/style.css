@@ -1072,3 +1072,204 @@ h1, h2, h3, h4 { line-height: 1.2; font-weight: 800; letter-spacing: -.012em; }
 .current-scheme .current-link { text-decoration: none; border-bottom: 1px solid rgba(147, 217, 255, .45); padding-bottom: 1px; }
 .current-scheme .current-link:hover { color: #fff; border-color: #fff; }
 .prose + .category-block { margin-top: 22px; }
+
+
+/* ============================================================
+   Original-inspired compact layout
+   Keep the archived content and navigation; remove app-like UI.
+   ============================================================ */
+:root {
+  --radius: 0;
+  --radius-sm: 0;
+  --shadow: none;
+  --header-h: 54px;
+  --maxw: 1080px;
+}
+body {
+  background: #367fb4 !important;
+  background-image: none !important;
+  background-attachment: initial !important;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 15px;
+  line-height: 1.5;
+}
+a { text-decoration-thickness: auto; text-underline-offset: auto; }
+a:hover { text-decoration: underline; }
+.site-header {
+  position: relative;
+  background: transparent;
+  border: 0;
+  box-shadow: none;
+  -webkit-backdrop-filter: none;
+  backdrop-filter: none;
+}
+.header-inner {
+  max-width: 1080px;
+  height: auto;
+  min-height: 48px;
+  padding: 7px 16px;
+  gap: 12px;
+}
+.brand { gap: 0; }
+.brand-tile, .brand-text { display: none; }
+.top-nav {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0;
+  margin: 0 auto;
+}
+.top-nav a {
+  padding: 3px 8px;
+  border-radius: 0;
+  background: none !important;
+  color: #fff;
+  font-size: 14px;
+  font-weight: 400;
+}
+.top-nav a + a::before {
+  content: "|";
+  color: rgba(255,255,255,.7);
+  margin-right: 14px;
+}
+.top-nav a.is-active { color: #fff; text-decoration: underline; }
+.header-actions { margin-left: 0; }
+.icon-btn {
+  width: 32px;
+  height: 32px;
+  border: 1px solid rgba(255,255,255,.35);
+  border-radius: 2px;
+  background: transparent;
+  box-shadow: none;
+}
+.mobile-drawer {
+  background: #286894;
+  border: 0;
+  box-shadow: none;
+  border-top: 1px solid rgba(255,255,255,.25);
+}
+.mobile-drawer a {
+  border-radius: 0;
+  border: 0;
+  font-weight: 400;
+}
+.site-main { padding: 12px 16px 32px; }
+.page-layout {
+  max-width: 1080px;
+  grid-template-columns: 190px minmax(0,1fr);
+  gap: 22px;
+}
+.page-layout.no-sidebar { max-width: 940px; }
+.home-main .page-layout.no-sidebar { max-width: 940px; }
+.card, .system-card, .section-card, .stat-box, .photo-card, .dir-card,
+.sitemap-col, .figure-card, .placeholder-card, .sidebar-mobile,
+.current-scheme, .entity-header, .city-description, .notes, .prose-content {
+  border-radius: 0;
+  box-shadow: none;
+}
+.card, .system-card, .section-card, .stat-box, .photo-card, .dir-card,
+.sitemap-col, .figure-card, .placeholder-card, .sidebar-mobile {
+  background: transparent;
+  border: 0;
+}
+.sidebar {
+  position: static;
+  max-height: none;
+  overflow: visible;
+  padding: 0;
+}
+.side-btn { margin: 0 0 5px; }
+.side-btn img {
+  border-radius: 0;
+  box-shadow: none;
+}
+.side-btn.is-active { outline: 1px solid rgba(255,255,255,.75); outline-offset: 1px; }
+.sidebar-mobile { border-top: 1px solid rgba(255,255,255,.25); border-bottom: 1px solid rgba(255,255,255,.25); }
+.sidebar-mobile summary { padding: 9px 0; }
+.sidebar-mobile-grid { padding: 4px 0 10px; }
+.sidebar-mobile-grid a {
+  padding: 4px 0;
+  background: none;
+  border: 0;
+  border-radius: 0;
+  text-decoration: underline;
+}
+.page-header { margin: 2px 0 14px; }
+.page-header h1 { font-size: 1.65rem; font-weight: 700; }
+.section-title, .section-head .section-title { font-size: 1.15rem; font-weight: 700; }
+.prose p { line-height: 1.55; }
+.entity-header { padding: 0; }
+.entity-logo, .entity-flag { border-radius: 0; box-shadow: none; }
+.system-grid { display: block; }
+.system-card { padding: 0; margin: 0 0 12px; }
+.stat-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 16px;
+}
+.stat-grid div { display: inline; }
+.stat-grid dt, .stat-grid dd { display: inline; font-size: .88rem; font-weight: 400; text-transform: none; letter-spacing: 0; }
+.stat-grid dt::after { content: ": "; }
+.stat-grid dd { margin: 0; color: #fff; }
+.timeline-item, .news-item, .gb-msg, .arh1-item {
+  border-color: rgba(255,255,255,.22);
+}
+.timeline-item { padding: 6px 0; }
+.year-link { font-weight: 600; }
+.event-block { border-left-width: 2px; }
+.scheme-zoom { border-radius: 0; box-shadow: none; }
+.gallery-grid { gap: 14px; }
+.photo-link, .razn-btn img { border-radius: 0; }
+.dir-grid {
+  display: block;
+  columns: 2;
+  column-gap: 28px;
+}
+.dir-card {
+  display: inline;
+  padding: 0;
+  margin: 0 0 5px;
+  color: #fff;
+  text-decoration: underline;
+}
+.dir-card-thumb, .dir-card .missing-tag { display: none; }
+.dir-card-title { display: inline; }
+.dir-card:hover { transform: none; background: none; }
+.count-badge, .search-count { border: 0; border-radius: 0; background: none; padding: 0; }
+.site-footer {
+  margin-top: 24px;
+  padding: 16px 16px 22px;
+  background: transparent;
+  border-top: 1px solid rgba(255,255,255,.25);
+}
+.footer-nav { gap: 3px 10px; }
+.footer-nav a { text-decoration: underline; }
+.search-overlay { background: rgba(0,0,0,.55); backdrop-filter: none; }
+.search-panel {
+  background: #286894;
+  border: 1px solid rgba(255,255,255,.4);
+  border-radius: 0;
+  box-shadow: none;
+}
+.search-item, .search-item:hover, .search-item.is-active {
+  border-radius: 0;
+  background: rgba(255,255,255,.08);
+  border-color: transparent;
+}
+.lb-toolbar, .lb-caption { background: #173e59; border-color: rgba(255,255,255,.2); }
+.lb-btn { border-radius: 2px; box-shadow: none; }
+@media (max-width: 980px) {
+  .page-layout { grid-template-columns: minmax(0,1fr); }
+  .sidebar { display: none; }
+  .sidebar-mobile { display: block; }
+  .dir-grid { columns: 2; }
+}
+@media (max-width: 640px) {
+  .site-main { padding: 10px 12px 28px; }
+  .header-inner { padding: 6px 10px; }
+  .top-nav { display: none; }
+  .menu-toggle { display: inline-flex; }
+  .header-actions { margin-left: auto; }
+  .dir-grid { columns: 1; }
+  .timeline-item { grid-template-columns: 72px minmax(0,1fr); }
+}
