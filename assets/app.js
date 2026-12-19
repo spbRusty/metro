@@ -10,6 +10,34 @@
   var root = document.documentElement;
   var base = root.dataset.base || '';
 
+  /* On narrow screens place the city directory after the page-specific content.
+     On desktop restore the original left-hand sidebar position. */
+  (function placeMobileCityDirectory() {
+    var layout = document.querySelector('.page-layout');
+    var sidebar = layout && layout.querySelector(':scope > .sidebar');
+    var content = layout && layout.querySelector(':scope > .content-col');
+    if (!layout || !sidebar || !content) return;
+    var originalParent = layout;
+    var originalNext = content;
+    var mobile = window.matchMedia('(max-width: 980px)');
+    function place() {
+      if (mobile.matches) {
+        var target = document.querySelector('.home-hero') ||
+          document.querySelector('.timeline-section');
+        if (target && target.parentNode) {
+          target.parentNode.insertBefore(sidebar, target.nextSibling);
+        } else {
+          content.appendChild(sidebar);
+        }
+      } else if (sidebar.parentNode !== originalParent || sidebar.nextElementSibling !== originalNext) {
+        originalParent.insertBefore(sidebar, originalNext);
+      }
+    }
+    place();
+    if (mobile.addEventListener) mobile.addEventListener('change', place);
+    else mobile.addListener(place);
+  })();
+
   function $(id) { return document.getElementById(id); }
   function on(el, ev, fn, opts) { if (el) el.addEventListener(ev, fn, opts); }
   function clamp(v, a, b) { return Math.min(b, Math.max(a, v)); }
