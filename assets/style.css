@@ -1584,3 +1584,40 @@ a:hover { text-decoration: underline; }
   .sidebar-inner { gap: 4px; }
   .sidebar .side-btn { width: min(100%, 230px); }
 }
+
+
+/* Repositioned city directory at the end of the main content on mobile */
+@media (max-width: 980px) {
+  .content-col > .sidebar {
+    display: block !important;
+    position: static;
+    width: 100%;
+    max-height: none;
+    overflow: visible;
+    margin: 22px 0 0;
+    padding: 0;
+  }
+  .content-col > .sidebar .sidebar-inner {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 5px;
+    width: 100%;
+  }
+  .content-col > .sidebar .side-btn {
+    display: block;
+    width: min(100%, 260px);
+    margin: 0;
+  }
+  .content-col > .sidebar .side-btn img {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: 5px;
+    box-shadow: 0 2px 7px rgba(3, 20, 33, .22);
+  }
+}
+@media (max-width: 480px) {
+  .content-col > .sidebar .sidebar-inner { gap: 4px; }
+  .content-col > .sidebar .side-btn { width: min(100%, 230px); }
+}
