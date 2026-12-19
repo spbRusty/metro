@@ -1506,3 +1506,32 @@ a:hover { text-decoration: underline; }
   .region-entry { grid-template-columns: 1fr; gap: 12px; margin: 22px 0 32px; }
   .region-entry-card { min-height: 140px; padding: 22px; }
 }
+
+
+/* Главная: единая вертикальная колонка как в исходной структуре */
+.home-directory {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 7px;
+  width: min(100%, 310px);
+  margin: 26px 0 34px;
+}
+.home-directory a {
+  display: block;
+  width: fit-content;
+  max-width: 100%;
+  line-height: 0;
+  text-decoration: none;
+}
+.home-directory img {
+  display: block;
+  width: auto;
+  max-width: 100%;
+  height: auto;
+  border: 0;
+}
+.home-directory-region { margin-bottom: 2px; }
+.home-directory-city { margin: 0; }
+.home-directory a:hover { filter: brightness(1.12); }
+.home-directory a:focus-visible { outline: 2px solid #fff; outline-offset: 3px; }
