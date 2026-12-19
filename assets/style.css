@@ -1375,3 +1375,49 @@ a:hover { text-decoration: underline; }
 @media (max-width: 760px) {
   .home-city-list { display: block; }
 }
+
+
+/* Homepage city directory: original-style vertical rows with one image+label link */
+.home-city-list {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 5px;
+  max-width: 360px;
+  line-height: 1.35;
+}
+.home-city {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  width: 100%;
+  min-height: 34px;
+  margin: 0;
+  padding: 2px 4px;
+  color: #fff;
+  font-size: .96rem;
+  line-height: 1.3;
+  text-decoration: none;
+  white-space: normal;
+}
+.home-city img {
+  display: block;
+  width: 42px;
+  height: 25px;
+  flex: 0 0 42px;
+  object-fit: contain;
+}
+.home-city span {
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+.home-city:not(:last-child)::after { content: none; }
+.home-city:hover {
+  color: #fff;
+  background: rgba(255,255,255,.09);
+}
+.home-city-section .section-title,
+.home-group-link { max-width: 360px; }
+@media (max-width: 480px) {
+  .home-city-list { max-width: 100%; }
+}
