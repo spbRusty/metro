@@ -1313,3 +1313,33 @@ a:hover { text-decoration: underline; }
   .home-stats { gap:6px 14px; }
   .home-stats-title { flex-basis:100%; }
 }
+
+
+/* Tighter city directory on the home page */
+.home-city-list {
+  max-width: 760px;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  column-gap: 18px;
+  row-gap: 3px;
+}
+.home-city {
+  gap: 7px;
+  padding: 1px 0;
+  font-size: .94rem;
+  line-height: 1.25;
+}
+.home-city img {
+  width: 34px;
+  height: 21px;
+  flex-basis: 34px;
+}
+.home-city-section .section-title {
+  max-width: 760px;
+}
+.home-group-link { max-width: 760px; }
+@media (max-width: 760px) {
+  .home-city-list { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 480px) {
+  .home-city-list { grid-template-columns: 1fr; }
+}
