@@ -1421,3 +1421,36 @@ a:hover { text-decoration: underline; }
 @media (max-width: 480px) {
   .home-city-list { max-width: 100%; }
 }
+
+
+/* City navigation: original image buttons, no duplicate text labels */
+.city-tabs { margin: 22px 0 26px; }
+.city-tab-list {
+  display:flex; gap:22px; align-items:center;
+  margin:0 0 18px; padding:0 0 7px;
+  border-bottom:1px solid rgba(255,255,255,.35);
+}
+.city-tab {
+  appearance:none; border:0; border-bottom:3px solid transparent;
+  border-radius:0; padding:5px 2px 8px; margin:0;
+  background:transparent; color:#fff; font:700 1.2rem Arial,Helvetica,sans-serif;
+  cursor:pointer;
+}
+.city-tab.is-active { border-bottom-color:#fff; }
+.city-tab-panel[hidden] { display:none !important; }
+.city-image-grid {
+  display:flex; flex-direction:column; align-items:flex-start;
+  gap:9px; max-width:100%;
+}
+.city-image-link {
+  display:inline-flex; align-items:center; justify-content:flex-start;
+  width:max-content; max-width:100%; padding:0; margin:0;
+  line-height:0; text-decoration:none;
+}
+.city-image-link img {
+  display:block; width:auto; height:auto; max-width:100%;
+  object-fit:contain; border:0; margin:0;
+}
+.city-image-link:hover { filter:brightness(1.12); }
+.city-image-link:focus-visible { outline:2px solid #fff; outline-offset:3px; }
+.city-tabs .home-group-link { max-width:none; margin-top:14px; }
