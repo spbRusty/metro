@@ -1535,3 +1535,52 @@ a:hover { text-decoration: underline; }
 .home-directory-city { margin: 0; }
 .home-directory a:hover { filter: brightness(1.12); }
 .home-directory a:focus-visible { outline: 2px solid #fff; outline-offset: 3px; }
+
+
+/* Mobile city navigation: keep the original image buttons visible above content */
+@media (max-width: 980px) {
+  .page-layout {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+  }
+  .page-layout > .sidebar {
+    display: block !important;
+    position: static;
+    order: 0;
+    width: 100%;
+    max-height: none;
+    overflow: visible;
+    padding: 0;
+    margin: 0;
+  }
+  .sidebar-inner {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 5px;
+    width: 100%;
+  }
+  .sidebar .side-btn {
+    display: block;
+    width: min(100%, 260px);
+    margin: 0;
+  }
+  .sidebar .side-btn img {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: 5px;
+    box-shadow: 0 2px 7px rgba(3, 20, 33, .22);
+  }
+  .page-layout > .content-col {
+    order: 1;
+    width: 100%;
+  }
+  .sidebar-mobile { display: none !important; }
+}
+@media (max-width: 480px) {
+  .page-layout { gap: 16px; }
+  .sidebar-inner { gap: 4px; }
+  .sidebar .side-btn { width: min(100%, 230px); }
+}
