@@ -227,7 +227,32 @@
   <div class="lb-caption" id="lb-caption"></div>
 </div>
 
-<script src="assets/search.js" defer></script>
+<script>
+(() => {
+  const tabs = [...document.querySelectorAll(".city-tab")];
+  const panels = [...document.querySelectorAll(".city-tab-panel")];
+  tabs.forEach((tab, index) => {
+    tab.addEventListener("click", () => {
+      tabs.forEach((item, i) => {
+        const active = i === index;
+        item.classList.toggle("is-active", active);
+        item.setAttribute("aria-selected", String(active));
+        item.tabIndex = active ? 0 : -1;
+        panels[i].hidden = !active;
+        panels[i].classList.toggle("is-active", active);
+      });
+    });
+    tab.addEventListener("keydown", event => {
+      if (event.key === "ArrowRight" || event.key === "ArrowLeft") {
+        event.preventDefault();
+        tabs[(index + (event.key === "ArrowRight" ? 1 : tabs.length - 1)) % tabs.length].click();
+        tabs[(index + (event.key === "ArrowRight" ? 1 : tabs.length - 1)) % tabs.length].focus();
+      }
+    });
+  });
+})();
+</script>
+\n<script src="assets/search.js" defer></script>
 <script src="assets/app.js" defer></script>
 </body>
 </html>
